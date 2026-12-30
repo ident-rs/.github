@@ -1,10 +1,10 @@
 <img alt="ident" src="logo.svg" width="300">
 
-Ident is an OpenID Connect provider that you host yourself, written in Rust. It is built from crates that each implement a family of published standards and can be used on their own.
+Ident is a set of Rust crates for identity, and an OpenID Connect provider built from them that you host yourself. Each crate implements a family of published standards and can be used on its own.
 
 Status: pre-release and not audited. Any interface may change.
 
-Intention: build a community, enable people to build on top of these primitives, and pool resources to formally verify and expand them together.
+We want to build a community around well-built Rust crates for identity. Right now that means battle testing them together. The longer goal is to formally verify as much of the code as possible.
 
 Development is at [gitlab.com/ident-rs](https://gitlab.com/ident-rs). The repositories here are mirrors.
 
