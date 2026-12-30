@@ -4,6 +4,8 @@ Ident is an OpenID Connect provider that you host yourself, written in Rust. It 
 
 Status: pre-release and not audited. Any interface may change.
 
+Intention: build a community, enable people to build on top of these primitives, and formally verify them together.
+
 Development is at [gitlab.com/ident-rs](https://gitlab.com/ident-rs). The repositories here are mirrors.
 
 | Where | What |
