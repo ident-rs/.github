@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
-  <img alt="ident" src="logo-light.svg" width="280">
-</picture>
+<img alt="ident" src="logo.svg" width="300">
 
 Ident is an OpenID Connect provider that you host yourself, written in Rust. It is built from crates that each implement a family of published standards and can be used on their own.
 
