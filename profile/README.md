@@ -1,4 +1,4 @@
-<img alt="ident" src="logo.svg" width="300">
+![ident](hero.svg)
 
 Ident is a set of Rust crates for identity, and an OpenID Connect provider built from them that you host yourself. Each crate implements a family of published standards and can be used on its own.
 
